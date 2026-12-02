@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmedramzi77.github.io/alyousifi-net/sitemap.xml
+Sitemap: https://alyousifi-net.netlify.app/sitemap.xml
