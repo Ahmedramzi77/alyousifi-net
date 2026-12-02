@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://ahmedramzi77.github.io; connect-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
+
+  <title>سياسة الخصوصية وحماية البيانات | تطبيق اليوسفي نت</title>
+  <meta name="description" content="سياسة الخصوصية وحماية البيانات الرسمية لتطبيق اليوسفي نت (Alyousifi Net) — بإدارة المهندس أحمد رمزي طربوش." />
+  <meta name="theme-color" content="#B71C1C" />
+  <link rel="canonical" href="https://ahmedramzi77.github.io/alyousifi-net/privacy.html" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --red-900: #8E0000;
+      --red-800: #B71C1C;
+      --red-700: #C62828;
+      --red-soft: #FEF2F2;
+      --gold: #F59E0B;
+      --bg: #F8FAFC;
+      --text: #111827;
+      --muted: #4B5563;
+      --border: #E5E7EB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 18px; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(183, 28, 28, 0.12);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img {
+      width: 42px; height: 42px; border-radius: 12px;
+      border: 2px solid var(--red-800); background: #fff;
+    }
+    .brand strong { display: block; font-size: 1.1rem; font-weight: 900; color: var(--red-800); line-height: 1.2; }
+    .brand span { display: block; font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      font-family: 'Cairo', sans-serif; font-weight: 800; border-radius: 12px;
+      padding: 9px 16px; font-size: 0.9rem; cursor: pointer; border: none;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-back { background: var(--red-soft); color: var(--red-800); border: 1px solid #FECACA; }
+    .btn-red { background: linear-gradient(135deg, var(--red-800), var(--red-700)); color: #fff; }
+    .btn-wa { background: #25D366; color: #fff; }
+
+    .hero-mini {
+      background: linear-gradient(135deg, var(--red-900), var(--red-800), var(--red-700));
+      color: #fff;
+      padding: 36px 0 42px;
+      text-align: center;
+    }
+    .hero-mini h1 { font-size: clamp(1.5rem, 3vw, 2.15rem); font-weight: 900; margin-bottom: 8px; }
+    .hero-mini p { color: rgba(255,255,255,0.9); font-size: 0.96rem; }
+    .pkg-badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(253,230,138,0.45);
+      color: #FDE68A;
+      padding: 3px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      direction: ltr;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin: 26px 0;
+      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.05);
+    }
+    .card h2 {
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--red-900);
+      margin: 22px 0 8px;
+      border-right: 4px solid var(--red-800);
+      padding-right: 10px;
+    }
+    .card h2:first-child { margin-top: 0; }
+    .card p, .card li { color: var(--muted); font-size: 0.96rem; }
+    .card ul { padding-right: 20px; margin: 8px 0 12px; display: grid; gap: 6px; }
+
+    .link-inline { color: var(--red-800); font-weight: 800; text-decoration: underline; }
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .footer {
+      background: #111827;
+      color: rgba(255,255,255,0.8);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <img src="./logo.png" alt="شعار تطبيق اليوسفي نت" width="42" height="42" />
+        <div>
+          <strong>اليوسفي نت</strong>
+          <span>سياسة الخصوصية وحماية البيانات</span>
+        </div>
+      </a>
+      <a class="btn btn-back" href="./">← العودة للرئيسية</a>
+    </div>
+  </header>
+
+  <section class="hero-mini">
+    <div class="container">
+      <h1>🔒 سياسة الخصوصية وحماية البيانات</h1>
+      <p>يلتزم تطبيق «اليوسفي نت» بحماية خصوصية مستخدميه وبياناتهم الشخصية والمالية وفق أعلى معايير الأمان.</p>
+      <div class="pkg-badge">com.alyousifi.alyousifi_net</div>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="card">
+      <h2>1. البيانات التي يجمعها التطبيق</h2>
+      <ul>
+        <li><strong>بيانات الحساب الأساسية:</strong> الاسم، رقم الهاتف، العنوان، ونوع النشاط وذلك لإنشاء الحساب وتوثيقه.</li>
+        <li><strong>وثائق التوثيق وإيصالات التغذية:</strong> الصور التي يرفعها المستخدم طوعاً لتفعيل الحساب أو إيداع الرصيد في المحفظة.</li>
+        <li><strong>بيانات العمليات:</strong> أرقام الهواتف أو معرّفات اللاعبين المُدخلة لتنفيذ عمليات سداد الاتصالات، الباقات، كروت الواي فاي، أو شحن الألعاب والبرامج.</li>
+      </ul>
+
+      <h2>2. كيفية استخدام البيانات وحمايتها</h2>
+      <ul>
+        <li>تُستخدم البيانات حصرياً لتنفيذ العمليات المطلوبة من قِبل المستخدم، وإصدار الإشعارات والتقارير المحاسبية، وتقديم الدعم الفني.</li>
+        <li>جميع الاتصالات مشفّرة بالكامل عبر بروتوكول <strong>HTTPS/TLS</strong>، كما يتم حماية العمليات الحساسة برمز سري مشفّر (PIN) والبصمة.</li>
+        <li>لا يتم بيع أو تأجير أو مشاركة بيانات المستخدمين مع أي أطراف إعلانية أو جهات خارجية غير مخوّلة.</li>
+      </ul>
+
+      <h2>3. التخزين المحلي والمزامنة داخل الجهاز</h2>
+      <p>
+        يحفظ التطبيق نسخة محلية مشفّرة ومؤقتة من الباقات والخدمات والصور داخل جهازك لتسريع التصفح وتقليل استهلاك الإنترنت، مع إمكانية مسحها في أي وقت عبر تسجيل الخروج أو حذف بيانات التطبيق.
+      </p>
+
+      <h2>4. حذف الحساب والبيانات</h2>
+      <p>
+        يحق لأي مستخدم طلب حذف حسابه وبياناته الشخصية في أي وقت سواء من داخل التطبيق مباشرة (<strong>حسابي ← طلب حذف الحساب نهائياً</strong>) أو عبر صفحة
+        <a class="link-inline" href="./delete-account.html">طلب حذف الحساب والبيانات</a>.
+      </p>
+
+      <h2>5. التواصل والدعم الفني</h2>
+      <p>
+        المطور والإدارة: <strong>المهندس أحمد رمزي طربوش</strong><br />
+        الهاتف وواتساب الدعم الرسمي: <strong dir="ltr">+967 715 332 877</strong>
+      </p>
+
+      <div class="actions-row">
+        <a class="btn btn-red" href="./delete-account.html">🗑️ الانتقال لصفحة حذف الحساب</a>
+        <a class="btn btn-wa" href="https://wa.me/967715332877" target="_blank" rel="noopener noreferrer">💬 تواصل واتساب 715332877</a>
+        <a class="btn btn-back" href="./">🏠 الصفحة الرئيسية</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © جميع الحقوق محفوظة لتطبيق <strong>اليوسفي نت (Alyousifi Net)</strong> — بإدارة المهندس أحمد رمزي طربوش • آخر تحديث: ديسمبر 2026
+    </div>
+  </footer>
+
+  <script>
+    if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+  </script>
+</body>
+</html>

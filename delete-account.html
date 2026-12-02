@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://ahmedramzi77.github.io; connect-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
+
+  <title>طلب حذف الحساب والبيانات | تطبيق اليوسفي نت</title>
+  <meta name="description" content="الصفحة الرسمية لطلب حذف الحساب والبيانات في تطبيق اليوسفي نت (Alyousifi Net) — بإدارة المهندس أحمد رمزي طربوش." />
+  <meta name="theme-color" content="#B71C1C" />
+  <link rel="canonical" href="https://ahmedramzi77.github.io/alyousifi-net/delete-account.html" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --red-900: #8E0000;
+      --red-800: #B71C1C;
+      --red-700: #C62828;
+      --red-soft: #FEF2F2;
+      --gold: #F59E0B;
+      --bg: #F8FAFC;
+      --text: #111827;
+      --muted: #4B5563;
+      --border: #E5E7EB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 18px; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(183, 28, 28, 0.12);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img {
+      width: 42px; height: 42px; border-radius: 12px;
+      border: 2px solid var(--red-800); background: #fff;
+    }
+    .brand strong { display: block; font-size: 1.1rem; font-weight: 900; color: var(--red-800); line-height: 1.2; }
+    .brand span { display: block; font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      font-family: 'Cairo', sans-serif; font-weight: 800; border-radius: 12px;
+      padding: 10px 18px; font-size: 0.92rem; cursor: pointer; border: none;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-back { background: var(--red-soft); color: var(--red-800); border: 1px solid #FECACA; }
+    .btn-red { background: linear-gradient(135deg, var(--red-800), var(--red-700)); color: #fff; }
+    .btn-wa { background: #25D366; color: #fff; }
+
+    .hero-mini {
+      background: linear-gradient(135deg, var(--red-900), var(--red-800), var(--red-700));
+      color: #fff;
+      padding: 36px 0 42px;
+      text-align: center;
+    }
+    .hero-mini h1 { font-size: clamp(1.5rem, 3vw, 2.15rem); font-weight: 900; margin-bottom: 8px; }
+    .hero-mini p { color: rgba(255,255,255,0.9); font-size: 0.96rem; }
+    .pkg-badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(253,230,138,0.45);
+      color: #FDE68A;
+      padding: 3px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      direction: ltr;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin: 26px 0;
+      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.05);
+    }
+    .card h2 {
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--red-900);
+      margin: 22px 0 8px;
+      border-right: 4px solid var(--red-800);
+      padding-right: 10px;
+    }
+    .card h2:first-child { margin-top: 0; }
+    .card p, .card li { color: var(--muted); font-size: 0.96rem; }
+    .card ul, .card ol { padding-right: 22px; margin: 8px 0 12px; display: grid; gap: 6px; }
+
+    .del-form {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-top: 14px;
+      display: grid;
+      gap: 12px;
+    }
+    .del-form label { display: block; font-size: 0.88rem; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+    .del-form input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid #D1D5DB;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    .del-form input:focus { outline: none; border-color: var(--red-800); box-shadow: 0 0 0 3px rgba(183,28,28,0.12); }
+
+    .note-box {
+      background: var(--red-soft);
+      border: 1px solid #FECACA;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      color: var(--red-900);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .footer {
+      background: #111827;
+      color: rgba(255,255,255,0.8);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <img src="./logo.png" alt="شعار تطبيق اليوسفي نت" width="42" height="42" />
+        <div>
+          <strong>اليوسفي نت</strong>
+          <span>طلب حذف الحساب والبيانات</span>
+        </div>
+      </a>
+      <a class="btn btn-back" href="./">← العودة للرئيسية</a>
+    </div>
+  </header>
+
+  <section class="hero-mini">
+    <div class="container">
+      <h1>🗑️ طلب حذف الحساب والبيانات</h1>
+      <p>يتيح تطبيق «اليوسفي نت» لجميع المستخدمين حذف حساباتهم وبياناتهم الشخصية بكل سهولة وشفافية.</p>
+      <div class="pkg-badge">com.alyousifi.alyousifi_net</div>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="card">
+      <h2>الطريقة الأولى: من داخل التطبيق مباشرة</h2>
+      <ol>
+        <li>افتح تطبيق <strong>«اليوسفي نت»</strong> وسجّل الدخول إلى حسابك.</li>
+        <li>انتقل إلى تبويب <strong>«حسابي»</strong> في الشريط السفلي.</li>
+        <li>اضغط على <strong>«طلب حذف الحساب نهائياً»</strong> وأكّد الطلب.</li>
+      </ol>
+
+      <h2>الطريقة الثانية: إرسال طلب حذف الحساب بدون فتح التطبيق</h2>
+      <p>أدخل رقم هاتفك المسجل في التطبيق ليتم تجهيز رسالة طلب الحذف وإرسالها مباشرة إلى إدارة الدعم الرسمي (المهندس أحمد رمزي طربوش):</p>
+
+      <div class="del-form">
+        <div>
+          <label for="userPhone">رقم الهاتف المسجل في الحساب *</label>
+          <input id="userPhone" type="tel" inputmode="numeric" placeholder="مثال: 77XXXXXXX" dir="ltr" />
+        </div>
+        <div>
+          <label for="userName">الاسم الكامل أو رقم الحساب (اختياري)</label>
+          <input id="userName" type="text" placeholder="أدخل اسمك أو رقم حسابك" />
+        </div>
+        <button type="button" class="btn btn-wa" onclick="sendDeleteRequest()">
+          💬 إرسال طلب حذف الحساب عبر واتساب الإدارة (715332877)
+        </button>
+      </div>
+
+      <h2>البيانات التي يتم حذفها والمدة الزمنية</h2>
+      <ul>
+        <li>يتم إغلاق الحساب وحذف بيانات الملف الشخصي، بيانات الدخول، وصور وثائق الهوية المرفوعة خلال <strong>48 ساعة عمل</strong> كحد أقصى.</li>
+        <li>يتم تصفية وإعادة أي رصيد متبقٍ في المحفظة لصاحب الحساب قبل الإغلاق النهائي.</li>
+        <li>يُحتفظ بسجلات القيود المالية السابقة فقط للالتزام بالمتطلبات المحاسبية والقانونية.</li>
+      </ul>
+
+      <div class="note-box">
+        للاستفسار أو المتابعة المباشرة: اتصل على <span dir="ltr">+967 715 332 877</span> أو راسلنا عبر واتساب الإدارة.
+      </div>
+
+      <div class="actions-row">
+        <a class="btn btn-red" href="tel:+967715332877">📞 اتصال مباشر 715332877</a>
+        <a class="btn btn-back" href="./privacy.html">🔒 سياسة الخصوصية</a>
+        <a class="btn btn-back" href="./">🏠 الصفحة الرئيسية</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © جميع الحقوق محفوظة لتطبيق <strong>اليوسفي نت (Alyousifi Net)</strong> — بإدارة المهندس أحمد رمزي طربوش
+    </div>
+  </footer>
+
+  <script>
+    if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+
+    function sendDeleteRequest() {
+      var phone = (document.getElementById('userPhone').value || '').trim();
+      var name = (document.getElementById('userName').value || '').trim();
+      if (!phone) {
+        alert('يرجى إدخال رقم الهاتف المسجل في الحساب أولاً.');
+        document.getElementById('userPhone').focus();
+        return;
+      }
+      var msg = 'السلام عليكم، أرغب بطلب حذف حسابي وبياناتي نهائياً من تطبيق اليوسفي نت.\n' +
+                'رقم الهاتف المسجل: ' + phone +
+                (name ? '\nالاسم / رقم الحساب: ' + name : '');
+      var url = 'https://wa.me/967715332877?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
