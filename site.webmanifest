@@ -1,0 +1,24 @@
+{
+  "name": "تطبيق اليوسفي نت",
+  "short_name": "اليوسفي نت",
+  "description": "الموقع الرسمي لتحميل تطبيق اليوسفي نت لخدمات الاتصالات والرصيد والباقات في اليمن",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "https://ahmedramzi77.github.io/alyousifi-net/",
+  "display": "standalone",
+  "background_color": "#B71C1C",
+  "theme_color": "#B71C1C",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

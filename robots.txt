@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedramzi77.github.io/alyousifi-net/sitemap.xml
