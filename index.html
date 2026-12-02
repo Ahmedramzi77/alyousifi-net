@@ -4,6 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://ahmedramzi77.github.io https://fgfnqkxxeywwjgtsstia.supabase.co; connect-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
 
   <title>تطبيق اليوسفي نت | تحميل تطبيق اليوسفي لخدمات الاتصالات والرصيد والباقات في اليمن</title>
   <meta name="description" content="الموقع الرسمي لتحميل تطبيق اليوسفي نت (Alyousifi Net) في اليمن — شحن الرصيد، تسديد باقات يمن موبايل، يو (YOU)، باقات يو المخفض، سبأفون، واي، الإنترنت الأرضي والـ 4G، كروت شبكات الواي فاي، شحن الألعاب والبرامج، والذكاء الاصطناعي اليوسفي AI الذي يعمل حتى بدون إنترنت. بإدارة المهندس أحمد رمزي طربوش." />
@@ -389,6 +392,12 @@
       gap: 9px;
       margin-bottom: 12px;
       box-shadow: 0 8px 18px rgba(106, 27, 77, 0.28);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .ai-banner:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(106, 27, 77, 0.36);
     }
     .ai-icon-box {
       width: 44px;
@@ -489,7 +498,8 @@
       padding: 6px 4px 8px;
       text-align: center;
     }
-    .nav-tab { font-size: 0.58rem; font-weight: 800; color: #6B7280; }
+    .nav-tab { font-size: 0.58rem; font-weight: 800; color: #6B7280; cursor: pointer; transition: color 0.15s ease; }
+    .nav-tab:hover { color: var(--red-800); }
     .nav-tab .dot {
       width: 26px;
       height: 26px;
@@ -578,21 +588,6 @@
     }
     .feat-card h3 { font-size: 1.14rem; font-weight: 900; color: var(--red-900); margin-bottom: 8px; }
     .feat-card p { font-size: 0.94rem; color: var(--muted); }
-
-    /* Screenshots */
-    .shots-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .shot-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 10px;
-      box-shadow: var(--shadow-sm);
-    }
-    .shot-card img { width: 100%; border-radius: 15px; aspect-ratio: 9/16; object-fit: cover; }
 
     /* Install Steps */
     .steps-grid {
@@ -764,7 +759,7 @@
         <a href="#contact">التواصل</a>
       </nav>
 
-      <a class="btn btn-header-dl" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download">
+      <a class="btn btn-header-dl" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download" rel="noopener noreferrer">
         ⬇ تحميل التطبيق
       </a>
     </div>
@@ -782,13 +777,13 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-dl-main" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download" download="alyousifi-net-v1.2.4-arm64.apk">
+            <a class="btn btn-dl-main" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download" download="alyousifi-net-v1.2.4-arm64.apk" rel="noopener noreferrer">
               ⬇ تحميل النسخة الحديثة (64-بت • 22 MB)
             </a>
-            <a class="btn" style="background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.35);padding:15px 22px;border-radius:16px;font-size:0.98rem;" href="https://fgfnqkxxeywwjgtsstia.supabase.co/storage/v1/object/public/releases/alyousifi-net-v1.2.4-armv7.apk" download="alyousifi-net-v1.2.4-armv7.apk">
+            <a class="btn" style="background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.35);padding:15px 22px;border-radius:16px;font-size:0.98rem;" href="https://fgfnqkxxeywwjgtsstia.supabase.co/storage/v1/object/public/releases/alyousifi-net-v1.2.4-armv7.apk" download="alyousifi-net-v1.2.4-armv7.apk" rel="noopener noreferrer">
               ⬇ نسخة الأجهزة القديمة (v7 • 20 MB)
             </a>
-            <a class="btn btn-wa-main" href="https://wa.me/967715332877" target="_blank" rel="noopener">
+            <a class="btn btn-wa-main" href="https://wa.me/967715332877" target="_blank" rel="noopener noreferrer">
               💬 واتساب 715332877
             </a>
           </div>
@@ -814,7 +809,7 @@
               </div>
 
               <div class="app-body">
-                <div class="ai-banner">
+                <a class="ai-banner" href="#features" title="تعرف على الذكاء الاصطناعي اليوسفي AI">
                   <div class="ai-icon-box">✨</div>
                   <div class="ai-copy">
                     <strong>اليوسفي AI</strong>
@@ -822,7 +817,7 @@
                     <p>اسأل عن رصيدك والباقات والخدمات — يعمل حتى بدون إنترنت</p>
                   </div>
                   <span class="ai-ask-btn">اسأل الآن &gt;</span>
-                </div>
+                </a>
 
                 <div class="app-sec-head">
                   <strong>الخدمات الإلكترونية</strong>
@@ -830,51 +825,51 @@
                 </div>
 
                 <div class="srv-grid">
-                  <div class="srv-tile">
+                  <a class="srv-tile" href="#networks">
                     <div class="srv-ico" style="background:#B71C4A;">📱</div>
                     <span>كبينة السداد</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#networks">
                     <div class="srv-ico" style="background:#F5A600;">🏷️</div>
                     <span>باقات يو المخفض (جنوب)</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#FF6D00;">📶</div>
                     <span>كبينة WIFI</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#00A86B;">🧩</div>
                     <span>البرامج والبطاقات</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#1E88E5;">🎮</div>
                     <span>معرض الألعاب</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#contact">
                     <div class="srv-ico" style="background:#3949AB;">💳</div>
                     <span>غذي حسابك</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#7B1FA2;">⇄</div>
                     <span>التحويل لحساب</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#F59E0B;">👥</div>
                     <span>إدارة العملاء</span>
-                  </div>
-                  <div class="srv-tile">
+                  </a>
+                  <a class="srv-tile" href="#features">
                     <div class="srv-ico" style="background:#00897B;">📡</div>
                     <span>شبكاتي</span>
-                  </div>
+                  </a>
                 </div>
               </div>
 
               <div class="app-bottom-nav">
-                <div class="nav-tab active"><div class="dot">🏠</div>الرئيسية</div>
-                <div class="nav-tab"><div class="dot">🏅</div>الخدمات</div>
-                <div class="nav-tab"><div class="dot">👤</div>حسابي</div>
-                <div class="nav-tab"><div class="dot">📊</div>التقارير</div>
-                <div class="nav-tab"><div class="dot">⋯</div>المزيد</div>
+                <a class="nav-tab active" href="#top"><div class="dot">🏠</div>الرئيسية</a>
+                <a class="nav-tab" href="#features"><div class="dot">🏅</div>الخدمات</a>
+                <a class="nav-tab" href="#install"><div class="dot">👤</div>حسابي</a>
+                <a class="nav-tab" href="#faq"><div class="dot">📊</div>التقارير</a>
+                <a class="nav-tab" href="#contact"><div class="dot">⋯</div>المزيد</a>
               </div>
             </div>
           </div>
@@ -1038,7 +1033,7 @@
           <span class="contact-phone">715332877</span>
           <div class="contact-btns">
             <a class="btn btn-call" href="tel:+967715332877">📞 اتصال مباشر</a>
-            <a class="btn btn-wa-main" href="https://wa.me/967715332877" target="_blank" rel="noopener">💬 مراسلة واتساب</a>
+            <a class="btn btn-wa-main" href="https://wa.me/967715332877" target="_blank" rel="noopener noreferrer">💬 مراسلة واتساب</a>
             <button type="button" class="btn btn-copy" id="copyPhoneBtn" onclick="copyAdminPhone()">📋 نسخ الرقم 715332877</button>
           </div>
         </div>
@@ -1051,9 +1046,10 @@
     <div class="container footer-inner">
       <div>© جميع الحقوق محفوظة لتطبيق <strong>اليوسفي نت (Alyousifi Net)</strong> — بإدارة المهندس أحمد رمزي طربوش • هاتف وواتساب: <span dir="ltr">715332877</span></div>
       <div class="footer-links">
-        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download">تحميل APK</a>
-        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=privacy">سياسة الخصوصية</a>
-        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=delete-account">حذف الحساب</a>
+        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download" rel="noopener noreferrer">تحميل APK (64-بت)</a>
+        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/storage/v1/object/public/releases/alyousifi-net-v1.2.4-armv7.apk" rel="noopener noreferrer">تحميل APK (v7)</a>
+        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=privacy" target="_blank" rel="noopener noreferrer">سياسة الخصوصية</a>
+        <a href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=delete-account" target="_blank" rel="noopener noreferrer">حذف الحساب</a>
       </div>
     </div>
   </footer>
@@ -1064,24 +1060,53 @@
       <img src="./logo.png" alt="اليوسفي نت" width="38" height="38" style="border-radius:10px;border:1px solid #B71C1C;" />
       <div>
         <strong style="display:block;font-size:0.9rem;color:#8E0000;line-height:1.2;">تطبيق اليوسفي نت</strong>
-        <span style="font-size:0.74rem;color:#4B5563;">مجاني للأندرويد • تحميل مباشر</span>
+        <span style="font-size:0.74rem;color:#4B5563;">مجاني للأندرويد • 64-بت و v7</span>
       </div>
     </div>
-    <a class="btn btn-header-dl" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download">⬇ تحميل APK</a>
+    <div style="display:flex;gap:6px;">
+      <a class="btn btn-header-dl" style="padding:8px 11px;font-size:0.8rem;" href="https://fgfnqkxxeywwjgtsstia.supabase.co/functions/v1/public-pages?page=download" rel="noopener noreferrer">⬇ 64-بت</a>
+      <a class="btn" style="background:#FEF2F2;color:#B71C1C;border:1px solid #FECACA;padding:8px 10px;font-size:0.8rem;" href="https://fgfnqkxxeywwjgtsstia.supabase.co/storage/v1/object/public/releases/alyousifi-net-v1.2.4-armv7.apk" rel="noopener noreferrer">⬇ v7</a>
+    </div>
   </div>
 
   <script>
+    if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+
+    function showCopySuccess() {
+      var btn = document.getElementById('copyPhoneBtn');
+      if (!btn) return;
+      btn.textContent = '✅ تم نسخ الرقم 715332877';
+      setTimeout(function () {
+        btn.textContent = '📋 نسخ الرقم 715332877';
+      }, 2500);
+    }
+
     function copyAdminPhone() {
       var num = '715332877';
-      var btn = document.getElementById('copyPhoneBtn');
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(num).then(function () {
-          if (btn) {
-            btn.textContent = '✅ تم نسخ الرقم 715332877';
-            setTimeout(function () { btn.textContent = '📋 نسخ الرقم 715332877'; }, 2500);
-          }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(num).then(showCopySuccess).catch(function () {
+          fallbackCopy(num);
         });
+      } else {
+        fallbackCopy(num);
       }
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showCopySuccess();
+      } catch (e) {}
+      document.body.removeChild(ta);
     }
   </script>
 </body>
